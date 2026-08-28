@@ -1,6 +1,6 @@
 # Karsten Pedersen
 
-I'm passionate about DevOps, Distributed Systems, Software Engineering, and Web Development. Mainly working with Elixir, Go, TypeScript, Postgres, Svelte, and Nix.
+I'm passionate about DevOps, Infrastructure as Code, Distributed Systems, and Web Development. Mainly working with Gleam, Go, TypeScript, Postgres, Svelte, and Nix.
 
 ## Continuous Learning
 
